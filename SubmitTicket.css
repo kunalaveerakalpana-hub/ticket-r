@@ -1,0 +1,31 @@
+.submit-container{
+  padding:40px;
+  background:#f4f6f9;
+  min-height:100vh;
+}
+.submit-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+}
+.submit-header h2{
+  margin:0;
+}
+.back-btn{
+  padding:8px 15px;
+  border:none;
+  background:#4facfe;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+.back-btn:hover{
+  background:#2f80ed;
+}
+.ticket-form-wrapper{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0px 4px 15px rgba(0,0,0,0.1);
+}

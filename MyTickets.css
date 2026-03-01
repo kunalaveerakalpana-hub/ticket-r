@@ -1,0 +1,27 @@
+.mytickets-container{
+  padding:40px;
+  background:#f4f6f9;
+  min-height:100vh;
+}
+.tickets-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+}
+.tickets-header select{
+  padding:8px;
+  border-radius:5px;
+}
+.tickets-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+  gap:20px;
+}
+.no-ticket{
+  background:white;
+  padding:40px;
+  text-align:center;
+  border-radius:10px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
